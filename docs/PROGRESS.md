@@ -12,7 +12,7 @@ Current Version: `0.1.0` (in development)
 
 ## Step 1 — Flutter Foundation
 - [x] `1.1` Initialize Flutter Android project at repository root
-- [ ] `1.2` Set up project folder structure
+- [x] `1.2` Set up project folder structure
 - [ ] `1.3` Configure `pubspec.yaml`
 - [ ] `1.4` Configure Material 3 theme
 - [ ] `1.5` Add required documentation (`README.md`, `CHANGELOG.md`, `CONTRIBUTING.md`)
