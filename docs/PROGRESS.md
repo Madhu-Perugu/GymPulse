@@ -16,4 +16,4 @@ Current Version: `0.1.0` (in development)
 - [x] `1.3` Configure `pubspec.yaml`
 - [x] `1.4` Configure Material 3 theme
 - [x] `1.5` Add required documentation (`README.md`, `CHANGELOG.md`, `CONTRIBUTING.md`)
-- [ ] `1.6` Run initial analysis and verify application launches
+- [x] `1.6` Run initial analysis and verify application launches
